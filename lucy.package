@@ -1,0 +1,21 @@
+
+[package]
+name = "colorkit"
+version = "1.0.0"
+description = "beauty for Lucy"
+authors = ["Nimacpp"]
+license = "MIT"
+repository = "https://github.com/nimacpp/colorkit"
+readme = "README.md"
+
+[lucy]
+min_version = "2.1.0"
+
+[lib]
+root = "src/main.lucy"
+
+[dependencies]
+
+[dev-dependencies]
+
+[tests]
